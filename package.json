@@ -1,0 +1,58 @@
+{
+  "name": "@agentinbox/mcp",
+  "version": "0.1.0",
+  "description": "MCP server + TypeScript SDK for AgentInbox — the safe email layer for AI agents. Give your agent a real customer-support inbox with guardrails: false-promise detection, URL whitelisting, human-like send delays, and a revenue-generating upsell engine.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agentinbox-mcp": "dist/cli.js"
+  },
+  "main": "dist/sdk.js",
+  "types": "dist/sdk.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/sdk.d.ts",
+      "import": "./dist/sdk.js"
+    }
+  },
+  "files": [
+    "dist",
+    "server.json",
+    "SKILL.md",
+    "README.md"
+  ],
+  "mcpName": "io.github.adsman888/agentinbox",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "email",
+    "customer-support",
+    "guardrails",
+    "upsell",
+    "agentinbox",
+    "claude",
+    "openclaw"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adsman888/agentinbox-mcp.git"
+  },
+  "homepage": "https://agentinbox.dev",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

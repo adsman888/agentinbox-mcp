@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.adsman888/agentinbox",
+  "description": "Safe email layer for AI agents: real support inboxes, guardrailed replies (false-promise detection, URL whitelist, human-like delays), escalation routing, and a revenue-generating upsell engine.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/adsman888/agentinbox-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://agentinbox.dev",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@agentinbox/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AGENTINBOX_API_KEY",
+          "description": "Your AgentInbox API key (get a free one at https://agentinbox.dev)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentinbox.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: 'Bearer aik_live_...' — get a free API key at https://agentinbox.dev",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
