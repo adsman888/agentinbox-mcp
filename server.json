@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "io.github.adsman888/agentinbox",
-  "description": "Safe email layer for AI agents: real support inboxes, guardrailed replies (false-promise detection, URL whitelist, human-like delays), escalation routing, and a revenue-generating upsell engine.",
+  "description": "Safe support inbox for AI agents running e-commerce and DTC stores: real inboxes, guardrailed replies (false-promise detection, URL whitelist, human-like delays), WISMO/refund intent classification, escalation routing, and a revenue-generating upsell engine.",
   "status": "active",
   "repository": {
     "url": "https://github.com/adsman888/agentinbox-mcp",
@@ -36,7 +36,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token: 'Bearer aik_live_...' — get a free API key at https://agentinbox.dev",
+          "description": "Bearer token: 'Bearer aik_live_...' \u2014 get a free API key at https://agentinbox.dev",
           "isRequired": true,
           "isSecret": true,
           "format": "string"

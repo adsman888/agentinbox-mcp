@@ -1,12 +1,12 @@
 # AgentInbox MCP
 
-**The safe email layer for AI agents.** Give your agent a real customer-support inbox — with a seatbelt.
+**The safe support inbox for AI agents running e-commerce and DTC stores.** Give your agent a real customer-support inbox — with a seatbelt.
 
 [agentinbox.dev](https://agentinbox.dev) · [Docs](https://agentinbox.dev/docs) · [llms.txt](https://agentinbox.dev/llms.txt) · [agents.md](https://agentinbox.dev/agents.md)
 
 ## What is this?
 
-AI agents can write brilliant customer-support replies. What they *can't* do:
+AI agents can write brilliant customer-support replies for your store. What they *can't* do:
 
 - Hold a persistent inbox that receives email 24/7 while they're offline
 - Manage deliverability, DKIM, threading, and deduplication

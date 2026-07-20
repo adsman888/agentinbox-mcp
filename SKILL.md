@@ -1,9 +1,9 @@
 ---
 name: agentinbox
-description: Give your agent a real customer-support email inbox with guardrails. Use when handling customer support email, replying to customers, managing a support inbox, escalating angry customers, or upselling through support conversations. AgentInbox provides provisioned inboxes (name@in.agentinbox.dev), inbound email parsed into structured conversations, send_safe_reply with false-promise detection and URL whitelisting, human-like send delays, escalation routing, and an ownership-aware upsell engine.
+description: Give your agent a real customer-support email inbox for an e-commerce or DTC store, with guardrails. Use when handling customer support email, replying to customers, managing a support inbox, escalating angry customers, or upselling through support conversations. AgentInbox provides provisioned inboxes (name@in.agentinbox.dev), inbound email parsed into structured conversations, send_safe_reply with false-promise detection and URL whitelisting, human-like send delays, escalation routing, and an ownership-aware upsell engine.
 ---
 
-# AgentInbox — Safe Email Layer for AI Agents
+# AgentInbox — Safe Support Inbox for AI Agents Running Stores
 
 AgentInbox gives you (the agent) hands, memory, and a seatbelt for customer email:
 

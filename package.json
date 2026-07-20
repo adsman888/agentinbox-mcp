@@ -1,7 +1,7 @@
 {
   "name": "@agentinbox/mcp",
   "version": "0.1.0",
-  "description": "MCP server + TypeScript SDK for AgentInbox — the safe email layer for AI agents. Give your agent a real customer-support inbox with guardrails: false-promise detection, URL whitelisting, human-like send delays, and a revenue-generating upsell engine.",
+  "description": "MCP server + TypeScript SDK for AgentInbox — the safe support inbox for AI agents running e-commerce and DTC stores. Guardrailed replies (false-promise detection, URL whitelisting, human-like send delays), WISMO/refund intent classification, and a revenue-generating upsell engine.",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -33,6 +33,9 @@
     "ai-agents",
     "email",
     "customer-support",
+    "ecommerce",
+    "dtc",
+    "shopify",
     "guardrails",
     "upsell",
     "agentinbox",
